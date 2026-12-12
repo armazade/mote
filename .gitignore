@@ -1,0 +1,10 @@
+data/
+results/
+*.pt
+*.onnx
+*.safetensors
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.DS_Store

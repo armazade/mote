@@ -8,7 +8,7 @@ The score is a signal for a human reviewer, not proof. Film emulation with real 
 
 ## Roadmap
 
-- [ ] Project setup
+- [x] Project setup
 - [ ] Dataset and a fixed test set, split by source (scanner, camera, app)
 - [ ] Baseline: pretrained backbone with a simple classifier on top
 - [ ] Full-resolution crops, so grain is not lost by resizing
